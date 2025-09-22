@@ -12,5 +12,7 @@ spring:
 
 logging:
   level:
-    org.springframework.web: DEBUG
-    org.springframework.security: DEBUG
+#    root: DEBUG # Включает дебаг-уровень для всех логов
+#    org.springframework.web: DEBUG  # Логирование HTTP запросов и ответов
+#    org.springframework.security: DEBUG  # Логирование процессов безопасности
+    com.example.auth_demo: DEBUG  # Логирование компонентов вашего проекта
